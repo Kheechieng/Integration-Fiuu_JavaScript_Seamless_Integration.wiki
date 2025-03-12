@@ -1,0 +1,1 @@
+Welcome to the Integration-Fiuu_JavaScript_Seamless_Integration wiki!
